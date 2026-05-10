@@ -1,0 +1,27 @@
+
+> estilo-commerce-platform@0.1.0 dev
+> next dev -p 3000
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.175:3000
+✓ Ready in 3.6s
+
+○ Compiling / ...
+ GET / 200 in 16.7s (next.js: 12.2s, application-code: 4.5s)
+ GET / 200 in 763ms (next.js: 29ms, application-code: 734ms)
+ GET /product/signal-oversized-tee 200 in 4.4s (next.js: 4.0s, generate-params: 1124ms, application-code: 422ms)
+ GET /collections/metro-drop 200 in 2.7s (next.js: 2.3s, generate-params: 753ms, application-code: 424ms)
+ GET / 200 in 3.4s (next.js: 1207ms, application-code: 2.2s)
+ GET / 200 in 725ms (next.js: 20ms, application-code: 705ms)
+ GET /product/signal-oversized-tee 200 in 1467ms (next.js: 622ms, generate-params: 54ms, application-code: 845ms)
+ GET /collections/metro-drop 200 in 1194ms (next.js: 455ms, generate-params: 31ms, application-code: 739ms)
+ GET / 200 in 586ms (next.js: 25ms, application-code: 561ms)
+ GET /product/signal-oversized-tee 200 in 435ms (next.js: 70ms, generate-params: 34ms, application-code: 364ms)
+○ Compiling /cart ...
+ GET /cart 200 in 8.9s (next.js: 8.0s, application-code: 936ms)
+○ Compiling /search ...
+ GET /search?query=hoodie 200 in 6.1s (next.js: 4.6s, application-code: 1507ms)
+ GET / 200 in 5.3s (next.js: 26ms, application-code: 5.3s)
+ GET /api/search?q=cargo 200 in 2.8s (next.js: 2.7s, application-code: 106ms)
+[?25h
